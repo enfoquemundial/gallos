@@ -65,7 +65,7 @@
 @media(orientation:landscape){.live-view.is-expanded .matchup-row .side-card .side-tag{font-size:clamp(16px,2.1vw,22px)}}
 
 /* Las filas se ajustan a los montos tras retirar nombres y cuotas. */
-#live-view .matchup-row .side-card{grid-template-rows:repeat(5,auto);grid-auto-rows:auto;row-gap:10px}
+#live-view .matchup-row .side-card{grid-template-rows:none;grid-auto-rows:auto;row-gap:10px}
 #live-view .matchup-row .quick-chips{min-height:min-content;margin-bottom:0}
 </style></head>
 <body>
@@ -207,7 +207,7 @@
           <span class="rooster-avatar white"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M6 18c1-4 3-7 6-8-1-2 0-4 2-4-.5 1 0 2 1 2 1-1 2-1 3 0-1 0-1 1-1 2 2 0 3 2 3 4-1-.5-2-.5-3 0 1 2 0 4-2 5-1 2-3 3-5 3-1-1-2-2-2-4-1 1-1 0-2 0z"/></svg></span>
         </div>
         <div class="quick-chips" id="chip-row-white"></div>
-        <button type="button" class="bet-btn" data-demo-publish="white" disabled>Apostar</button><small class="demo-inline-note">Prueba · Sin dinero real</small>
+        <button type="button" class="bet-btn" data-demo-publish="white" disabled>Apostar</button>
         <p class="advantage-note" id="advantage-note-white" role="status" aria-live="polite"></p>
       </div>
 
@@ -225,7 +225,7 @@
           <span class="rooster-avatar blue"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M6 18c1-4 3-7 6-8-1-2 0-4 2-4-.5 1 0 2 1 2 1-1 2-1 3 0-1 0-1 1-1 2 2 0 3 2 3 4-1-.5-2-.5-3 0 1 2 0 4-2 5-1 2-3 3-5 3-1-1-2-2-2-4-1 1-1 0-2 0z"/></svg></span>
         </div>
         <div class="quick-chips" id="chip-row-blue"></div>
-        <button type="button" class="bet-btn" data-demo-publish="blue" disabled>Apostar</button><small class="demo-inline-note">Prueba · Sin dinero real</small>
+        <button type="button" class="bet-btn" data-demo-publish="blue" disabled>Apostar</button>
         <p class="advantage-note" id="advantage-note-blue" role="status" aria-live="polite"></p>
       </div>
     </div>
