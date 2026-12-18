@@ -32,7 +32,7 @@ gallery=selected;opener=button;paused=false;elapsed=0;last=null;oldOverflow=docu
 progress.replaceChildren();gallery.items.forEach((item,i)=>{const bar=document.createElement('button');bar.type='button';bar.setAttribute('aria-label','Ver foto '+(i+1)+': '+item.name);bar.appendChild(document.createElement('span'));bar.addEventListener('click',()=>show(i));progress.appendChild(bar)});
 title.textContent=gallery.title;updatePause();dialog.showModal();document.body.style.overflow='hidden';document.getElementById('feed-pesas')?.pause?.();show(0);cancelAnimationFrame(raf);raf=requestAnimationFrame(tick);close.focus();
 }
-document.querySelectorAll('[data-story-gallery]').forEach(card=>{card.addEventListener('click',()=>open(card.dataset.storyGallery,card));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open(card.dataset.storyGallery,card)}})});
+document.querySelectorAll('[data-story-gallery]:not(.tournaments)').forEach(card=>{card.addEventListener('click',()=>open(card.dataset.storyGallery,card));card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open(card.dataset.storyGallery,card)}})});
 close.addEventListener('click',()=>dialog.close());
 dialog.addEventListener('close',()=>{++token;ready=false;cancelAnimationFrame(raf);last=null;document.body.style.overflow=oldOverflow;image.removeAttribute('src');gallery=null;opener?.focus({preventScroll:true})});
 dialog.querySelector('.stories-prev').addEventListener('click',()=>show(index-1));

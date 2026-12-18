@@ -1,0 +1,38 @@
+.category-card.tournaments {
+  color:white; text-align:left; font:inherit;
+}
+.category-card.tournaments strong {
+  position:absolute; bottom:12%; left:8%; z-index:2;
+  font-size:clamp(17px,4.2vw,32px); letter-spacing:-.03em;
+  text-shadow:0 2px 5px #000,0 0 14px #000;
+}
+.tournaments svg {
+  position:absolute; right:8%; top:12%; width:16%; max-width:36px;
+  z-index:2; color:#ffdf87; filter:drop-shadow(0 1px 3px #000);
+}
+#open-vip {font-size:clamp(9px,2.65vw,12px);padding-inline:2px}
+#vip {
+  position:fixed; inset:0; margin:auto; padding:clamp(14px,4vw,26px);
+  width:min(94vw,460px); max-width:94vw; max-height:90dvh; overflow:auto;
+  background:radial-gradient(ellipse at top left,#352735,transparent 50%),#101522;
+  border:1px solid #ffffff32; border-radius:22px; color:#fff;
+  box-shadow:0 20px 70px #0009; text-align:left;
+}
+#vip::backdrop {background:#02050bce;backdrop-filter:blur(6px)}
+body:has(#vip[open]) {overflow:hidden}
+#vip button {cursor:pointer;color:inherit;border:1px solid #ffffff25;background:#ffffff08}
+#vip form button {float:right;width:40px;height:40px;border-radius:50%;font-size:24px}
+#vip .vip-label {font-size:11px;letter-spacing:.16em;color:#ffce72;font-weight:800}
+#vip h2 {font-size:clamp(19px,5vw,26px);margin:5px 0 20px}
+.vip-levels {display:flex;gap:8px}
+#vip .vip-levels button {flex:1;border-radius:12px;height:44px;font-size:16px;font-weight:800}
+#vip button[aria-pressed=true] {background:linear-gradient(115deg,#ffe5a4,#f1b549);color:#241907}
+#vip ol {margin:14px 0;list-style:none;padding:0}
+#vip li {display:flex;align-items:center;gap:clamp(6px,2vw,12px);padding:15px 0;border-bottom:1px solid #ffffff19;--medal:#ffd271}
+#vip li:nth-child(2) {--medal:#cdd7e9}
+#vip li:nth-child(3) {--medal:#efa376}
+.vip-place {color:var(--medal);font-size:18px;font-weight:900;min-width:24px}
+#vip img {width:clamp(38px,11vw,54px);aspect-ratio:1;object-fit:cover;object-position:center 25%;border-radius:50%;border:2px solid var(--medal)}
+#vip li strong {font-size:clamp(15px,4vw,18px)}
+#vip li p,.vip-note {font-size:clamp(11px,3vw,13px);line-height:1.5;color:#bcc6d8;margin:4px 0 0}
+.vip-note {text-align:center}
