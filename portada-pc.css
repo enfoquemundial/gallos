@@ -6,7 +6,7 @@
   .home-hero{background:none;border-bottom:1px solid #ffffff30;margin-bottom:clamp(18px,2vw,38px)}
   .home-hero .action-row{display:grid;grid-template-columns:1fr 16% 18% 16% 1fr;gap:1.8%;max-width:none;padding:8px 0}
   .pc-brand img{display:block;width:clamp(140px,14vw,244px)}
-  .home-hero .action-row :is(#open-vip,.btn-promo,.btn-apostar){
+  .home-hero .action-row :is(.btn-hoy,.btn-promo,.btn-apostar){
     background:transparent;border:1.5px solid #ffffff90;border-radius:10px;animation:none;
     box-shadow:none;text-shadow:none;gap:.65vw;padding:0;height:clamp(40px,3.25vw,58px);
     min-height:0;font-size:clamp(11px,1.09vw,20px);font-weight:800;cursor:pointer
